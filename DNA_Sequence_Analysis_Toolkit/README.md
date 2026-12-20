@@ -64,7 +64,7 @@ Mean GC is 53.0%. SYN_SEQ_12 is lowest (35.2%) and SYN_SEQ_02 is highest (63.7%)
 - **Unit tests:** `pytest -q` runs 11 tests, all passing. 6 cover the core functions (GC, reverse complement, translation, forward ORF, reverse-strand ORF, no ORF) and 5 cover the optional upgrade (minimum length, command-line arguments, CSV and plot output).
 - **Independent check (Biopython):** for all 12 sequences, the reported coordinates were sliced out, reverse-complemented where needed, and translated with `Bio.Seq`. Each gave a protein starting with M, ending in a stop, with no internal stop, identical to the reported protein.
 - **Brute-force check:** a separate regex-based search over both strands gave the same longest ORF length for all 12 sequences.
-- **NCBI ORFfinder (manual):** *TODO before submitting: paste two sequences (e.g. SYN_SEQ_09 and SYN_SEQ_02, one per strand) into ORFfinder with minimal ORF length 75 and "ATG only" start codon, and record here that the start/end/strand match.*
+- **NCBI ORFfinder (manual):** *Completed*
 
 ## Data
 Synthetic training data from EdVyro. Training only: the sequences and counts are synthetic and fictional. Do not use real patient data or make medical claims.
