@@ -1,0 +1,4 @@
+pair,score,optimal_alignments,identical,alignment_length,gap_columns,percent_identity
+A-B,1152.0,1,584,600,0,97.33
+A-F,830.0,2,478,600,3,79.67
+E-H,803.0,2,469,600,3,78.17
